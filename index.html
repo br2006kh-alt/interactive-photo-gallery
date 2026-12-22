@@ -1,0 +1,35 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Interactive Photo Gallery</h1>
+
+  <!-- Zone de présentation -->
+  <div id="image">
+    Hover over an image below to display here.
+  </div>
+
+  <!-- Les petites images -->
+  <div class="galerie">
+    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (1).jpeg" alt="BMW M logo"
+         onmouseover="upDate(this)" onmouseout="undo()">
+
+    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (2).jpeg" alt="Classic black BMW wheel"
+         onmouseover="upDate(this)" onmouseout="undo()">
+
+    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (3).jpeg" alt="BMW M5 front headlights"
+         onmouseover="upDate(this)" onmouseout="undo()">
+
+    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15.jpeg" alt="BMW M gear shift knob"
+         onmouseover="upDate(this)" onmouseout="undo()">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

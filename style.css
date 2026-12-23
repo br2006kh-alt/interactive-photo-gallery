@@ -1,57 +1,58 @@
-
 body {
-    font-family: Arial, sans-serif;
-    background-color: #1b1b1b;
-    color: white;
-    text-align: center;
-    margin: 0;
-    padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #1b1b1b;
+  color: white;
+  text-align: center;
+  margin: 0;
+  padding: 20px;
 }
 
 h1 {
-    border-bottom: 3px solid #0066b1;
-    display: inline-block;
-    padding-bottom: 8px;
+  border-bottom: 3px solid #0066b1;
+  display: inline-block;
+  padding-bottom: 8px;
 }
 
+ 
 #image {
-    width: 90%;
-    max-width: 700px;
-    height: 450px;
-    margin: 20px auto;
-    border: 3px solid white;
-    border-radius: 10px;
-
-    background-color: black;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-size: contain;
-
-    display: flex;
-    justify-content: center;
-    align-items: flex-end;
-    padding-bottom: 15px;
-
-    font-size: 22px;
-    text-shadow: 2px 2px 4px black;
+  width: 90%;
+  max-width: 700px;
+  height: 450px;
+  margin: 20px auto;
+  border: 3px solid white;
+  border-radius: 10px;
+  background-color: black;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding-bottom: 15px;
+  font-size: 22px;
+  text-shadow: 2px 2px 4px black;
 }
 
+ 
 .galerie {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 15px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
 }
 
 .galerie img {
-    width: 160px;
-    height: 160px;
-    object-fit: cover;
-    border: 3px solid #555;
-    border-radius: 8px;
-    cursor: pointer;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  border: 3px solid #555;
+  border-radius: 8px;
+  cursor: pointer;
 }
 
-.galerie img:hover {
-    border-color: #e22718;
+ 
+.galerie img:hover,
+.galerie img:focus {
+  border-color: #e22718;
+  outline: 3px solid white;
 }

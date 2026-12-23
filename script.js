@@ -1,6 +1,16 @@
  
+function addTabIndex() {
+  console.log("La page est chargée");
+  var images = document.querySelectorAll(".preview");
+
+  for (var i = 0; i < images.length; i++) {
+    images[i].setAttribute("tabindex", "0");
+    console.log("tabindex ajouté à l'image " + (i + 1));
+  }
+}
+
+ 
 function upDate(previewPic) {
-  console.log("La souris est sur une image");
   console.log(previewPic.alt);
   console.log(previewPic.src);
 

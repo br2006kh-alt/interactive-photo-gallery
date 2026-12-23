@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,29 +6,42 @@
   <title>Interactive Photo Gallery</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body onload="addTabIndex()">
+  <main>
+    <h1>Interactive Photo Gallery</h1>
 
-  <h1>Interactive Photo Gallery</h1>
+    <!-- Zone de présentation -->
+    <div id="image">
+      Hover over an image below to display here.
+    </div>
 
-  <!-- Zone de présentation -->
-  <div id="image">
-    Hover over an image below to display here.
-  </div>
+    <!-- Les 6 images -->
+    <div class="galerie">
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-12%20at%2020.59.15%20(1).jpeg" alt="BMW M logo"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
 
-  <!-- Les petites images -->
-  <div class="galerie">
-    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (1).jpeg" alt="BMW M logo"
-         onmouseover="upDate(this)" onmouseout="undo()">
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-12%20at%2020.59.15%20(2).jpeg" alt="Classic black BMW wheel"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
 
-    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (2).jpeg" alt="Classic black BMW wheel"
-         onmouseover="upDate(this)" onmouseout="undo()">
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-12%20at%2020.59.15%20(3).jpeg" alt="BMW M5 front headlights"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
 
-    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15 (3).jpeg" alt="BMW M5 front headlights"
-         onmouseover="upDate(this)" onmouseout="undo()">
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-12%20at%2020.59.15.jpeg" alt="BMW M gear shift knob"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
 
-    <img src="image/WhatsApp Image 2026-12-12 at 20.59.15.jpeg" alt="BMW M gear shift knob"
-         onmouseover="upDate(this)" onmouseout="undo()">
-  </div>
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-22%20at%2023.58.32.jpeg" alt="BMW M speedometer with red needle"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
+
+      <img class="preview" src="image/WhatsApp%20Image%202026-12-22%20at%2023.58.33.jpeg" alt="Classic BMW steering wheel and dashboard"
+           onmouseover="upDate(this)" onmouseleave="undo()"
+           onfocus="upDate(this)" onblur="undo()">
+    </div>
+  </main>
 
   <script src="script.js"></script>
 </body>
